@@ -1,20 +1,20 @@
 {
-  "name": "wfdb",
-  "package": "wfdb",
-  "version": "1.0.0",
-  "title": "مكتبة wfdb — مكتبة wfdb للغة APL للغة APL",
-  "description": "مكتبة wfdb للغة APL. كلمات عربية للغة APL تلف حزمة wfdb.",
-  "entry": "wfdb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wfdb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wfdb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wfdb"
+ "name": "wfdb",
+ "package": "wfdb",
+ "version": "1.0.0",
+ "title": "مكتبة wfdb للغة APL",
+ "description": "مكتبة wfdb للغة APL. كلمات عربية للغة APL تلف حزمة wfdb.",
+ "entry": "wfdb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wfdb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wfdb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wfdb"
 }
