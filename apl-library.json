@@ -3,7 +3,7 @@
  "package": "wfdb",
  "version": "1.0.0",
  "title": "مكتبة wfdb للغة APL",
- "description": "مكتبة wfdb للغة APL. كلمات عربية للغة APL تلف حزمة wfdb.",
+ "description": "قراءة إشارات القلب الحيوية وتحليلها بأسماء عربية: السجلات والتعليقات.",
  "entry": "wfdb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
